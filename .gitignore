@@ -1,0 +1,16 @@
+# Virtual environment
+rag_app/
+Include/
+Lib/
+Scripts/
+share/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
